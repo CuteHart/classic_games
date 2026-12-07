@@ -1,0 +1,28 @@
+{% extends "templates/base.html" %}
+
+{% block title %}Top Games | Classic Games Archive{% endblock %}
+
+{% block content %}
+    <h1>Iconic Classic Titles</h1>
+    <p>Here are three foundational games every designer should study:</p>
+
+    <div class="game-grid">
+        <article class="card">
+            <h2>Tetris (1984)</h2>
+            <p><strong>Creator:</strong> Alexey Pajitnov</p>
+            <p>A masterclass in simple rules creating infinite replayability through spatial puzzle solving.</p>
+        </article>
+
+        <article class="card">
+            <h2>Pac-Man (1980)</h2>
+            <p><strong>Creator:</strong> Toru Iwatani</p>
+            <p>Introduced distinct AI personalities for each ghost, turning a simple maze chase into a strategic game.</p>
+        </article>
+
+        <article class="card">
+            <h2>Super Mario Bros. (1985)</h2>
+            <p><strong>Creator:</strong> Shigeru Miyamoto</p>
+            <p>Set the gold standard for side-scrolling platformers and taught players mechanics without text tutorials.</p>
+        </article>
+    </div>
+{% endblock %}
